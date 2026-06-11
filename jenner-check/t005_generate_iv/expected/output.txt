@@ -1,0 +1,12 @@
+                                               WOE Table for DTI Variable                                               
+
+  Obs  DTI  CNT  SUM_BAD  SUM_GOOD      DIST_BAD     DIST_GOOD             WOE        PRE_IV
+    1  0.6    8        0         8             0  0.5714285714               .             .
+    2  0.8    7        1         6  0.1666666667  0.4285714286  -94.4461608841  0.2473589928
+    3    1    5        5         0  0.8333333333             0               .             .
+
+                                               Information Value for DTI                                                
+
+  Obs  TABLEVAR            IV
+    1  dti       0.2473589928
+

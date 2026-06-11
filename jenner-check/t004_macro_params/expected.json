@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-11T22:34:15.840600+00:00",
+  "_captured_run_id": "r_019eb8cf7eaa7020a46d973b189125f6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote temp (1 rows, 1 columns).",
+    "NOTE: PROC PRINT data=temp",
+    "NOTE: PROC SQL"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

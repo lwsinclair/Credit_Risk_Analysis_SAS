@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_bad_definition",
+  "source_file": "Bad Definition.sas",
+  "source_commit": "4735d2b",
+  "tier": "real_data",
+  "notes": "By-group DATA step processing to compute max delinquency status per borrower and assign a bad flag (DQ >= 3 within 12 months). Original script used a.bad_def from SAS University Edition; adapted to use 25-row inline mock delinquency tracking dataset with pid, month, and dq_status fields."
+}

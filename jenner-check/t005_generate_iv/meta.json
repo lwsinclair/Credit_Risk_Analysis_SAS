@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_generate_iv",
+  "source_file": "Generate IV.sas",
+  "source_commit": "4735d2b",
+  "tier": "real_data",
+  "notes": "Variable binning for credit bureau features (DTI, utilization, age of oldest trade) followed by IV/WOE calculation using PROC MEANS and DATA step. Original used a macro iterating over all variables via PROC SQL with macro-resolved denominators; adapted to a single variable (DTI) using PROC MEANS + DATA step approach due to Jenner's macro variable resolution in PROC SQL queries."
+}

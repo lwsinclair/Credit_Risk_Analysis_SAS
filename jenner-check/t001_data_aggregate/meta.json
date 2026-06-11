@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_aggregate",
+  "source_file": "Data_aggregate_clean.sas",
+  "source_commit": "4735d2b",
+  "tier": "real_data",
+  "notes": "Data step operations (row/column selection, filtering, dropping), PROC SURVEYSELECT random sampling, PROC MEANS median output, and PROC UNIVARIATE distribution analysis. Original script used a.tu from SAS University Edition libname; adapted to use inline DATALINES mock credit bureau data (15 records with pid, acq_score, dq status, trade, and inquiry variables)."
+}

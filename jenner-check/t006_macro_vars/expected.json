@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-11T22:35:54.550153+00:00",
+  "_captured_run_id": "r_019eb8d312ea7d62afc5d6bc53021c93",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "max score = 720",
+    "all_scores = 720 650 580 700 490",
+    "NOTE: Macro variable MS2 = 720"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

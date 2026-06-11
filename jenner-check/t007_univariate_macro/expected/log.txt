@@ -1,0 +1,51 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA tu
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote tu (15 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset distout has 1 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA summeans
+
+
+NOTE: Read 1 rows from distout.
+NOTE: Wrote summeans (1 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset distout has 1 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC APPEND base=summeans data=distout
+
+NOTE: Appended 1 rows.
+NOTE: PROC MEANS
+NOTE: Output dataset distout has 1 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC APPEND base=summeans data=distout
+
+NOTE: Appended 1 rows.
+NOTE: PROC MEANS
+NOTE: Output dataset distout has 1 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC APPEND base=summeans data=distout
+
+NOTE: Appended 1 rows.
+NOTE: PROC MEANS
+NOTE: Output dataset distout has 1 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC APPEND base=summeans data=distout
+
+NOTE: Appended 1 rows.
+NOTE: PROC PRINT data=summeans
+
+NOTE: PROC PRINT completed: 5 observations printed, 4 variables

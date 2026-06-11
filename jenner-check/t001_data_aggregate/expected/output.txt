@@ -1,0 +1,137 @@
+
+The SURVEYSELECT Procedure
+
+Selection Method     SRS
+Input Data Set       tu
+Number of Obs Read   15
+Sample Size          6
+Sampling Weight      2.5000
+                                                  The MEANS Procedure
+
+ Variable              N            Mean        Std Dev         Minimum         Maximum
+ --------------------------------------------------------------------------------------
+ wrst_dq_sts_3m       13       0.6923077      0.8548504       0.0000000       2.0000000
+ acq_score            13     680.7692308     82.1037493     540.0000000     810.0000000
+ --------------------------------------------------------------------------------------
+
+
+  Obs  _TYPE_  _FREQ_  MEDIAN  ACQ_SCORE_MEDIAN
+-----  ------  ------  ------  ----------------
+    1       0      13       0               690
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  wrst_dq_sts_3m
+
+                                                        Moments
+
+N                                 15    Sum Weights                       15
+Mean                        1.000000    Sum Observations           15.000000
+Std Deviation               1.133893    Variance                    1.285714
+Skewness                    0.678398    Kurtosis                   -0.977208
+Uncorrected SS             33.000000    Corrected SS               18.000000
+Coeff Variation           113.389342    Std Error Mean              0.292770
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      1.000000  Std Deviation  1.133893
+Median    1.000000  Variance       1.285714
+Mode      0.000000  Range          3.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.000000
+1%          0.000000
+5%          0.000000
+10%         0.000000
+25% Q1      0.000000
+50% Median  1.000000
+75% Q3      2.000000
+90%         3.000000
+95%         3.000000
+99%         3.000000
+100% Max    3.000000
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     0.000000  Value     2.000000
+Value     0.000000  Value     2.000000
+Value     0.000000  Value     2.000000
+Value     0.000000  Value     3.000000
+Value     0.000000  Value     3.000000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         3.415650255  0.0041807
+Sign                        4  0.0078125
+Signed Rank                36  0.011718724
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  acq_score
+
+                                                        Moments
+
+N                                 15    Sum Weights                       15
+Mean                      657.333333    Sum Observations         9860.000000
+Std Deviation              98.159249    Variance                 9635.238095
+Skewness                   -0.194898    Kurtosis                   -1.013382
+Uncorrected SS        6616200.000000    Corrected SS           134893.333333
+Coeff Variation            14.932949    Std Error Mean             25.344609
+
+           Basic Statistical Measures           
+
+Location              Variability               
+--------  ----------  -------------  -----------
+Mean      657.333333  Std Deviation    98.159249
+Median    670.000000  Variance       9635.238095
+Mode      490.000000  Range           320.000000
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min      490.000000
+1%          490.000000
+5%          490.000000
+10%         520.000000
+25% Q1      580.000000
+50% Median  670.000000
+75% Q3      740.000000
+90%         780.000000
+95%         810.000000
+99%         810.000000
+100% Max    810.000000
+
+           Extreme Observations           
+
+Lowest                Highest             
+--------  ----------  --------  ----------
+Value     490.000000  Value     720.000000
+Value     520.000000  Value     740.000000
+Value     540.000000  Value     760.000000
+Value     580.000000  Value     780.000000
+Value     600.000000  Value     810.000000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         25.93582457         0
+Sign                      7.5  0.000061035
+Signed Rank               120  0.00065506
+
+

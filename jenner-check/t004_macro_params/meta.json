@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_macro_params",
+  "source_file": "macro programs.sas",
+  "source_commit": "4735d2b",
+  "tier": "real_data",
+  "notes": "SAS macro programming patterns: positional and keyword parameter styles using PROC SQL CREATE TABLE SELECT. Original used a.tu_bad; adapted to 8-row mock tu_bad with pid, ssn, acq_score, bad columns."
+}

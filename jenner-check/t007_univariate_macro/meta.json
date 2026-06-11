@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_univariate_macro",
+  "source_file": "univarate_macro.sas",
+  "source_commit": "4735d2b",
+  "tier": "real_data",
+  "notes": "Macro loop iterating over 5 credit risk variables, running PROC MEANS per variable and accumulating results with PROC APPEND into a summary dataset. Adapted from original a.tu with 15-row mock dataset covering acq_score, wrst_dq_sts_3m, num_tot_trade_1y, dti, trade_util."
+}

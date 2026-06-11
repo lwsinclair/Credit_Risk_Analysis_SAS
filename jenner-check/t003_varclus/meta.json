@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_varclus",
+  "source_file": "Clustering_proc varclus.sas",
+  "source_commit": "4735d2b",
+  "tier": "real_data",
+  "notes": "PROC CORR for correlation matrix across 16 credit bureau variables, followed by PROC VARCLUS with maxclusters=5 for variable clustering. Original script used a.tu_bad; adapted to use 20-row mock dataset covering all 16 variables. ODS OUTPUT rsquare= option removed as it is not yet supported in Jenner."
+}

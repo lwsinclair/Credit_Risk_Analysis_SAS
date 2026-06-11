@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_macro_vars",
+  "source_file": "Macro variables in data step and proc sql .sas",
+  "source_commit": "4735d2b",
+  "tier": "real_data",
+  "notes": "CALL SYMPUT to capture max value into macro variable, per-observation CALL SYMPUT for multiple variables, PROC SQL INTO: for scalar and separated-list macro variables. Adapted from original a.tu_bad with 5-row mock dataset."
+}

@@ -1,0 +1,52 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA tu_bad
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote tu_bad (8 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+MPRINT(TEST):   data temp;
+MPRINT(TEST):   x=1;
+MPRINT(TEST):   run;
+MPRINT(TEST):   proc print data=temp;
+MPRINT(TEST):   run;
+MPRINT(TEST2):   proc sql;
+MPRINT(TEST2):   create table temp as select pid, ssnCOMMAacq_scoreCOMMAbad
+MPRINT(TEST2):   from tu_bad
+MPRINT(TEST2):   order by pid;
+MPRINT(TEST2):   quit;
+NOTE: DATA temp
+
+
+NOTE: Wrote temp (1 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=temp
+
+NOTE: PROC PRINT completed: 1 observations printed, 1 variables
+NOTE: PROC SQL 
+
+NOTE: Table temp created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=temp
+
+NOTE: PROC PRINT completed: 8 observations printed, 4 variables
+MPRINT(TEST3):   proc sql;
+MPRINT(TEST3):   create table temp as select pid, ssnCOMMAacq_scoreCOMMAbad
+MPRINT(TEST3):   from tu_bad
+MPRINT(TEST3):   order by pid;
+MPRINT(TEST3):   quit;
+NOTE: PROC SQL 
+
+NOTE: Table temp created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=temp
+
+NOTE: PROC PRINT completed: 8 observations printed, 4 variables

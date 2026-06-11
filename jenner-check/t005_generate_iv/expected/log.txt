@@ -1,0 +1,61 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA tu_bad
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote tu_bad (20 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ivprep
+
+
+NOTE: Read 20 rows from tu_bad.
+NOTE: Wrote ivprep (20 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset totals has 1 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA _null_
+
+
+NOTE: Read 1 rows from totals.
+NOTE: Wrote _null_ (1 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+tot_bad=6 tot_good=14
+NOTE: PROC MEANS
+NOTE: Output dataset woe_dti has 4 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA iv_dti
+
+
+NOTE: Read 4 rows from woe_dti.
+NOTE: Wrote iv_dti (3 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset iv_dti_sum has 1 observations and 3 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA iv_dti_sum2
+
+
+NOTE: Read 1 rows from iv_dti_sum.
+NOTE: Wrote iv_dti_sum2 (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=iv_dti
+
+NOTE: PROC PRINT completed: 3 observations printed, 8 variables
+NOTE: PROC PRINT data=iv_dti_sum2
+
+NOTE: PROC PRINT completed: 1 observations printed, 2 variables

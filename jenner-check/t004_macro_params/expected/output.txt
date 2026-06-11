@@ -1,0 +1,31 @@
+
+  Obs  X
+-----  -
+    1  1
+
+                                      Positional Macro Parameters - Sorted by PID                                       
+
+  Obs       PID   SSN  ACQ_SCORE  BAD
+    1  A0000001  S001        720    0
+    2  A0000002  S002        650    0
+    3  A0000003  S003        580    1
+    4  A0000004  S004        700    0
+    5  A0000005  S005        490    1
+    6  A0000006  S006        780    0
+    7  A0000007  S007        610    0
+    8  A0000008  S008        540    1
+
+                                      Positional Macro Parameters - Sorted by PID                                       
+
+                                         Keyword Macro Parameters - Same Result                                         
+
+  Obs       PID   SSN  ACQ_SCORE  BAD
+    1  A0000001  S001        720    0
+    2  A0000002  S002        650    0
+    3  A0000003  S003        580    1
+    4  A0000004  S004        700    0
+    5  A0000005  S005        490    1
+    6  A0000006  S006        780    0
+    7  A0000007  S007        610    0
+    8  A0000008  S008        540    1
+

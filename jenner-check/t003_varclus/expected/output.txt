@@ -1,0 +1,82 @@
+                    The CORR Procedure
+          16 Variables:    active_bk   age_oldest_trade   dti   num_inquiries_1y   num_inquiries_3m   num_inquiries_6m   num_tot_trade_1y   num_trade_auto_1y   num_trade_card_1y   num_trade_co_3y   num_trade_mtg_1y   tot_trade_limit   tot_trade_open   trade_util   wrst_dq_sts_1y   wrst_dq_sts_3m
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+active_bk                20      0.30000      0.47016       6.00000      0.00000      1.00000
+age_oldest_trade         20     94.90000     53.02125    1898.00000     30.00000    200.00000
+dti                      20      0.65900      0.30783      13.18000      0.25000      1.20000
+num_inquiries_1y         20      3.30000      1.92217      66.00000      1.00000      7.00000
+num_inquiries_3m         20      1.75000      1.51744      35.00000      0.00000      5.00000
+num_inquiries_6m         20      2.25000      1.68195      45.00000      0.00000      5.00000
+num_tot_trade_1y         20      5.70000      3.04527     114.00000      2.00000     11.00000
+num_trade_auto_1y        20      1.20000      1.05631      24.00000      0.00000      3.00000
+num_trade_card_1y        20      2.60000      1.46539      52.00000      1.00000      5.00000
+num_trade_co_3y          20      1.10000      1.11921      22.00000      0.00000      3.00000
+num_trade_mtg_1y         20      0.65000      0.74516      13.00000      0.00000      2.00000
+tot_trade_limit          20  27350.00000  11581.63246  547000.00000  14000.00000  48000.00000
+tot_trade_open           20      8.65000      4.25843     173.00000      3.00000     16.00000
+trade_util               20      0.50100      0.29875      10.02000      0.10000      0.95000
+wrst_dq_sts_1y           20      1.55000      1.63755      31.00000      0.00000      5.00000
+wrst_dq_sts_3m           20      1.10000      1.25237      22.00000      0.00000      4.00000
+   Pearson Correlation Coefficients, N = 20
+           active_bkage_oldest_trade       dtinum_inquiries_1ynum_inquiries_3mnum_inquiries_6mnum_tot_trade_1ynum_trade_auto_1ynum_trade_card_1ynum_trade_co_3ynum_trade_mtg_1ytot_trade_limittot_trade_opentrade_utilwrst_dq_sts_1ywrst_dq_sts_3m
+--------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------
+active_bk   1.00000  -0.67857   0.83496   0.82698   0.84837   0.83195   0.87488   0.82661   0.87086   0.84017   0.61593   0.88827   0.87012   0.81086   0.79981   0.84022
+age_oldest_trade  -0.67857   1.00000  -0.91760  -0.86986  -0.86513  -0.90032  -0.89334  -0.85478  -0.86964  -0.83619  -0.75225  -0.84769  -0.89738  -0.93227  -0.84132  -0.82654
+dti        0.83496  -0.91760   1.00000   0.93896   0.97521   0.94997   0.95919   0.90385   0.94066   0.90163   0.86802   0.94168   0.95490   0.99114   0.95546   0.94912
+num_inquiries_1y   0.82698  -0.86986   0.93896   1.00000   0.94733   0.98491   0.92432   0.90208   0.90437   0.91499   0.81208   0.90053   0.92012   0.93248   0.93135   0.94888
+num_inquiries_3m   0.84837  -0.86513   0.97521   0.94733   1.00000   0.95375   0.93964   0.88656   0.92309   0.88322   0.84947   0.92464   0.93870   0.95955   0.94783   0.92779
+num_inquiries_6m   0.83195  -0.90032   0.94997   0.98491   0.95375   1.00000   0.92994   0.88872   0.89687   0.90867   0.78738   0.90310   0.93139   0.94636   0.94112   0.93699
+num_tot_trade_1y   0.87488  -0.89334   0.95919   0.92432   0.93964   0.92994   1.00000   0.96861   0.98599   0.96668   0.78627   0.98953   0.99394   0.94216   0.90027   0.93290
+num_trade_auto_1y   0.82661  -0.85478   0.90385   0.90208   0.88656   0.88872   0.96861   1.00000   0.97245   0.96161   0.76227   0.95766   0.96412   0.88661   0.87630   0.89915
+num_trade_card_1y   0.87086  -0.86964   0.94066   0.90437   0.92309   0.89687   0.98599   0.97245   1.00000   0.95631   0.78083   0.98245   0.98005   0.92547   0.88609   0.91199
+num_trade_co_3y   0.84017  -0.83619   0.90163   0.91499   0.88322   0.90867   0.96668   0.96161   0.95631   1.00000   0.73837   0.96352   0.95742   0.88747   0.88736   0.93123
+num_trade_mtg_1y   0.61593  -0.75225   0.86802   0.81208   0.84947   0.78738   0.78627   0.76227   0.78083   0.73837   1.00000   0.77726   0.77209   0.83386   0.85617   0.82905
+tot_trade_limit   0.88827  -0.84769   0.94168   0.90053   0.92464   0.90310   0.98953   0.95766   0.98245   0.96352   0.77726   1.00000   0.99080   0.92125   0.88845   0.91914
+tot_trade_open   0.87012  -0.89738   0.95490   0.92012   0.93870   0.93139   0.99394   0.96412   0.98005   0.95742   0.77209   0.99080   1.00000   0.94146   0.89702   0.91484
+trade_util   0.81086  -0.93227   0.99114   0.93248   0.95955   0.94636   0.94216   0.88661   0.92547   0.88747   0.83386   0.92125   0.94146   1.00000   0.94662   0.93659
+wrst_dq_sts_1y   0.79981  -0.84132   0.95546   0.93135   0.94783   0.94112   0.90027   0.87630   0.88609   0.88736   0.85617   0.88845   0.89702   0.94662   1.00000   0.94699
+wrst_dq_sts_3m   0.84022  -0.82654   0.94912   0.94888   0.92779   0.93699   0.93290   0.89915   0.91199   0.93123   0.82905   0.91914   0.91484   0.93659   0.94699   1.00000
+
+                         The GVARCLUS Procedure
+
+  Number of Variables            16
+  Number of Observations         20
+  Number of Clusters             5
+
+Variable Cluster Assignments
+
+  Variable                          Cluster    R-Squared
+  --------                          -------    ---------
+  active_bk                               3     1.000000
+  age_oldest_trade                        4     1.000000
+  dti                                     1     0.974388
+  num_inquiries_1y                        1     0.952619
+  num_inquiries_3m                        1     0.960484
+  num_inquiries_6m                        1     0.960951
+  num_tot_trade_1y                        2     0.991014
+  num_trade_auto_1y                       2     0.964243
+  num_trade_card_1y                       2     0.981802
+  num_trade_co_3y                         2     0.957991
+  num_trade_mtg_1y                        5     1.000000
+  tot_trade_limit                         2     0.984045
+  tot_trade_open                          2     0.984842
+  trade_util                              1     0.960853
+  wrst_dq_sts_1y                          1     0.948480
+  wrst_dq_sts_3m                          1     0.941942
+
+  Cluster 1 Members: dti, num_inquiries_1y, num_inquiries_3m, num_inquiries_6m, trade_util, wrst_dq_sts_1y, wrst_dq_sts_3m (Avg R-Sq=0.9571, 7 variables)
+  Cluster 2 Members: num_tot_trade_1y, num_trade_auto_1y, num_trade_card_1y, num_trade_co_3y, tot_trade_limit, tot_trade_open (Avg R-Sq=0.9773, 6 variables)
+  Cluster 3 Members: active_bk (Avg R-Sq=1.0000, 1 variables)
+  Cluster 4 Members: age_oldest_trade (Avg R-Sq=1.0000, 1 variables)
+  Cluster 5 Members: num_trade_mtg_1y (Avg R-Sq=1.0000, 1 variables)
+
+Eigenvalues of the Cluster Correlation Matrices
+
+  Cluster 1  Eigenvalue: 6.6997, 0.1111, 0.0825, 0.0542, 0.0363, 0.0110, 0.0052  Proportion: 0.9571
+  Cluster 2  Eigenvalue: 5.8639, 0.0608, 0.0433, 0.0184, 0.0096, 0.0040  Proportion: 0.9773
+  Cluster 3  Eigenvalue: 1.0000  Proportion: 1.0000
+  Cluster 4  Eigenvalue: 1.0000  Proportion: 1.0000
+  Cluster 5  Eigenvalue: 1.0000  Proportion: 1.0000
+
